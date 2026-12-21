@@ -1,0 +1,12 @@
+{
+  "name": "leaderboardprova",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "leaderboardprova",
+      "database_id": "4495e860-c277-4d5a-ac3d-031a47e3f02d"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "leaderboardprova",
+  "version": "1.2.1",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler deploy"
+  },
+  "cloudflare": {
+    "bindings": {
+      "API_KEY": {
+        "description": "Secret key for your leaderboard. Invent a long random password and paste the same value in the ApiKey property in App Inventor Designer."
+      }
+    }
+  }
+}
